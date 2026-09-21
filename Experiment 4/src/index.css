@@ -1,0 +1,64 @@
+:root {
+  --bg: #10131a;
+  --panel: #171b23;
+  --panel-alt: #1c212c;
+  --line: #2a303c;
+  --line-soft: #222732;
+
+  --ink: #e7e9ee;
+  --ink-dim: #8f97a8;
+  --ink-faint: #5a6273;
+
+  --amber: #e3a13f;
+  --amber-soft: #362c1b;
+  --cyan: #52d1c4;
+  --cyan-soft: #16302d;
+  --red: #e2685c;
+  --red-soft: #362321;
+
+  --radius-sm: 3px;
+  --radius-md: 6px;
+
+  --sans: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background: var(--amber-soft);
+  color: var(--ink);
+}
